@@ -1,0 +1,11 @@
+Feature,Mean_Absolute_SHAP,Note
+Sediment_%,2.076948180723157,Stability not applicable (single-model pipeline).
+Clay_%,3.239545448150175,Stability not applicable (single-model pipeline).
+Other_additive_%,0.6535650771800641,Stability not applicable (single-model pipeline).
+Firing_temperature_C,4.347857945930108,Stability not applicable (single-model pipeline).
+Firing_duration_h,8.554437440106016,Stability not applicable (single-model pipeline).
+Sediment_SiO2_%,3.4730874323153698,Stability not applicable (single-model pipeline).
+Sediment_Al2O3_%,4.734590154291209,Stability not applicable (single-model pipeline).
+Sediment_Fe2O3_%,1.862925513433455,Stability not applicable (single-model pipeline).
+Sediment_CaO_%,1.5059200199161538,Stability not applicable (single-model pipeline).
+Sediment_K2O_%,1.927958528797191,Stability not applicable (single-model pipeline).
